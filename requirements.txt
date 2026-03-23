@@ -1,0 +1,6 @@
+beautifulsoup4
+lxml
+markdown
+requests
+google-genai
+python-dotenv

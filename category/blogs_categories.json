@@ -1,0 +1,231 @@
+[{
+  "_id": {
+    "$oid": "6969c2de72771e96a3383e51"
+  },
+  "name": "New Cars",
+  "slug": "new-cars"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e956123f"
+  },
+  "name": "Bike Ownership",
+  "slug": "bike-ownership"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e9561245"
+  },
+  "name": "EV News",
+  "slug": "ev-news"
+},
+{
+  "_id": {
+    "$oid": "6970c03e4df91798e9561239"
+  },
+  "name": "Selling A Car",
+  "slug": "selling-a-car"
+},
+{
+  "_id": {
+    "$oid": "6970c0914df91798e956123d"
+  },
+  "name": "Car Ownership",
+  "slug": "car-ownership"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e956124c"
+  },
+  "name": "Guides",
+  "slug": "guides"
+},
+{
+  "_id": {
+    "$oid": "6970c06d4df91798e956123b"
+  },
+  "name": "Buying A Bike",
+  "slug": "buying-a-bike"
+},
+{
+  "_id": {
+    "$oid": "6970bf7e4df91798e9561233"
+  },
+  "name": "Bike News",
+  "slug": "bike-news"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e9561242"
+  },
+  "name": "Scooty Ownership",
+  "slug": "scooty-ownership"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e9561240"
+  },
+  "name": "Buying A Scooty",
+  "slug": "buying-a-scooty"
+},
+{
+  "_id": {
+    "$oid": "696f54f61c8a8237efb95031"
+  },
+  "name": "Car News",
+  "slug": "car-news"
+},
+{
+  "_id": {
+    "$oid": "6970bfb54df91798e9561235"
+  },
+  "name": "Scooty News",
+  "slug": "scooty-news"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e9561241"
+  },
+  "name": "Selling A Scooty",
+  "slug": "selling-a-scooty"
+},
+{
+  "_id": {
+    "$oid": "6969c2b472771e96a3383e50"
+  },
+  "name": "New Bikes",
+  "slug": "new-bikes"
+},
+{
+  "_id": {
+    "$oid": "6970bf444df91798e9561231"
+  },
+  "name": "News",
+  "slug": "news"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e9561249"
+  },
+  "name": "Others",
+  "slug": "others"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e956124b"
+  },
+  "name": "Best Cars",
+  "slug": "best-cars"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e9561244"
+  },
+  "name": "Insurance News",
+  "slug": "insurance-news"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e9561243"
+  },
+  "name": "Loan",
+  "slug": "loan"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e956124a"
+  },
+  "name": "Rules & Regulation",
+  "slug": "rules-regulation"
+},
+{
+  "_id": {
+    "$oid": "6970c1204df91798e956124d"
+  },
+  "name": "Compare Used Cars",
+  "slug": "compare-used-cars"
+},
+{
+  "_id": {
+    "$oid": "697d14c4203359a77e6cb8a0"
+  },
+  "name": "Buying A Car",
+  "slug": "buying-a-car"
+},
+{
+  "_id": {
+    "$oid": "697d15cb203359a77e6cb8a1"
+  },
+  "name": "Selling A Bike",
+  "slug": "selling-a-bike"
+},
+{
+  "_id": {
+    "$oid": "697d16a9203359a77e6cb8a2"
+  },
+  "name": "Loan News",
+  "slug": "loan-news"
+},
+{
+  "_id": {
+    "$oid": "697d181d203359a77e6cb8a4"
+  },
+  "name": "Compare Used Bikes",
+  "slug": "compare-used-bikes"
+},
+{
+  "_id": {
+    "$oid": "697d1874203359a77e6cb8a5"
+  },
+  "name": "Compare Used Scooty",
+  "slug": "compare-used-scooty"
+},
+{
+  "_id": {
+    "$oid": "697d1c71203359a77e6cb8a6"
+  },
+  "name": "Car Comparison",
+  "slug": "car-comparison"
+},
+{
+  "_id": {
+    "$oid": "697d1cac203359a77e6cb8a7"
+  },
+  "name": "Car Review",
+  "slug": "car-review"
+},
+{
+  "_id": {
+    "$oid": "697d1ce1203359a77e6cb8a8"
+  },
+  "name": "Insurance",
+  "slug": "insurance"
+},
+{
+  "_id": {
+    "$oid": "697d1d6a203359a77e6cb8a9"
+  },
+  "name": "Car Care",
+  "slug": "car-care"
+},
+{
+  "_id": {
+    "$oid": "6985bc2a27fa2ac30ecff0ff"
+  },
+  "name": "Used Bikes",
+  "slug": "used-bikes"
+},
+{
+  "_id": {
+    "$oid": "6985bc9927fa2ac30ecff100"
+  },
+  "name": "Used Cars",
+  "slug": "used-cars"
+},
+{
+  "_id": {
+    "$oid": "6985bca927fa2ac30ecff101"
+  },
+  "name": "Used Scooty",
+  "slug": "used-scooty"
+}]

@@ -1,0 +1,29 @@
+# Blog Generator - .gitignore
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (generated at runtime)
+data/
+
+# Temporary files from atomic writes
+*.tmp
+
+# Output files (large, generated)
+*.json.tmp
+
+# Environment and secrets
+.env
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
